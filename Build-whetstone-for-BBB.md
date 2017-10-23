@@ -15,5 +15,8 @@ ref.: https://users.soe.ucsc.edu/~rph/class/ce202f98/whetstone.c
 
 ### 3. Run
 ```
+~/Whetstone_BBB$ ./whetstone 500000
 
+Loops: 500000, Iterations: 1, Duration: 91 sec.
+C Converted Double Precision Whetstones: 549.5 MIPS
 ```
